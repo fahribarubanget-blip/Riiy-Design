@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riiy Design</title>
+<meta name="description" content="Riiy Design, jasa desain grafis. Lihat tata cara order dan hubungi lewat telepon, Instagram, atau TikTok.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color:#fff;
+  background:#1e3a9f;
+  background:linear-gradient(to top right,#1a1360 0%,#1e3a9f 48%,#2563eb 100%);
+  background-attachment:fixed;
+  min-height:100vh;
+  line-height:1.6;
+}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.88}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* Navigasi */
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px}
+.brand img{width:44px;height:44px;border-radius:12px;object-fit:cover}
+.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;font-size:15px;font-weight:500;color:#dbe6ff}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;font-weight:600;font-size:16px}
+.btn-solid{background:#fff;color:#1a2a8a}
+.btn-line{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.nav .btn{min-height:44px;padding:0 22px;font-size:15px}
+
+/* Hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:72px 0 88px}
+.hero-text{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#cfe0ff}
+h1{margin:0;font-size:clamp(40px,6vw,64px);line-height:1.08;font-weight:700;letter-spacing:-.02em}
+.lead{margin:0;font-size:18px;color:rgba(255,255,255,.84);max-width:520px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;padding-top:8px}
+.hero-logo{flex:0 1 380px;min-width:0;display:flex;justify-content:center}
+.hero-logo img{width:100%;max-width:380px;aspect-ratio:1/1;object-fit:cover;border-radius:40px;box-shadow:0 30px 80px rgba(8,10,60,.45)}
+
+/* Judul seksi */
+.section{padding-bottom:88px}
+.section-head{display:flex;flex-direction:column;gap:10px;margin-bottom:36px}
+h2{margin:0;font-size:clamp(28px,3.8vw,40px);font-weight:700;letter-spacing:-.01em}
+.section-head p{margin:0;font-size:17px;color:rgba(255,255,255,.82)}
+
+/* Langkah order */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.step{display:flex;gap:18px;align-items:flex-start;padding:22px 24px;border-radius:20px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18)}
+.num{flex:none;width:44px;height:44px;border-radius:50%;background:linear-gradient(160deg,#fff,#b9bdc9);color:#1a2a8a;font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center}
+.step h3{margin:0 0 4px;font-size:18px;font-weight:600}
+.step p{margin:0;font-size:15px;color:rgba(255,255,255,.82)}
+
+/* Catatan */
+.notes{padding:40px;border-radius:28px;background:#fff;color:#14205f}
+.notes h2{color:#1a2a8a;font-size:clamp(26px,3.2vw,34px)}
+.notes .sub{margin:8px 0 24px;font-size:16px;color:#4a5490}
+.notes ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+.notes li{display:flex;gap:14px;align-items:flex-start;font-size:16px}
+.notes li::before{content:"";flex:none;width:9px;height:9px;margin-top:11px;border-radius:50%;background:#2563eb}
+
+/* Kontak */
+.contacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.contact{display:flex;flex-direction:column;gap:8px;padding:26px;border-radius:20px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22)}
+.contact .label{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#cfe0ff}
+.contact .value{font-size:22px;font-weight:600;overflow-wrap:anywhere}
+
+footer{padding:32px 24px 48px;border-top:1px solid rgba(255,255,255,.16);text-align:center;font-size:15px;color:rgba(255,255,255,.82)}
+
+@media (max-width:860px){
+  .steps{grid-template-columns:1fr}
+  .contacts{grid-template-columns:1fr}
+  .hero{padding:48px 0 64px;gap:36px}
+  .notes{padding:28px 22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="#atas">
+      <img src="logo.png" alt="Logo Riiy Design">
+      <span>Riiy Design</span>
+    </a>
+    <nav class="nav-links" aria-label="Menu utama">
+      <a href="#order">Cara order</a>
+      <a href="#catatan">Catatan penting</a>
+      <a class="btn btn-solid" href="#kontak">Hubungi</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="atas">
+    <div class="hero-text">
+      <div class="eyebrow">Jasa desain grafis</div>
+      <h1>Riiy Design</h1>
+      <p class="lead">Pesan desain dengan alur yang jelas, dari brief sampai file final. Baca tata cara order dan ketentuannya dulu, lalu hubungi Riiy Design lewat telepon, Instagram, atau TikTok.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#order">Lihat cara order</a>
+        <a class="btn btn-line" href="#kontak">Hubungi sekarang</a>
+      </div>
+    </div>
+    <div class="hero-logo">
+      <img src="logo.png" alt="Logo Riiy Design">
+    </div>
+  </section>
+
+  <section class="section" id="order">
+    <div class="section-head">
+      <h2>Tata cara order</h2>
+      <p>Ikuti sepuluh langkah ini sesuai urutan supaya pengerjaan lancar.</p>
+    </div>
+    <ol class="steps">
+      <li class="step"><div class="num">1</div><div><h3>Baca syarat &amp; ketentuan</h3><p>Harap dibaca dulu sebelum order ya.</p></div></li>
+      <li class="step"><div class="num">2</div><div><h3>Hubungi Riiy Design</h3><p>Sampaikan jenis desain yang dibutuhkan.</p></div></li>
+      <li class="step"><div class="num">3</div><div><h3>Kirim brief &amp; data lengkap</h3><p>Konsep, warna, teks, logo, dan referensi.</p></div></li>
+      <li class="step"><div class="num">4</div><div><h3>Cek antrean &amp; sepakati harga</h3><p>Tentukan juga deadline payment.</p></div></li>
+      <li class="step"><div class="num">5</div><div><h3>Lakukan pembayaran / DP</h3><p>Sesuai waktu yang disepakati.</p></div></li>
+      <li class="step"><div class="num">6</div><div><h3>Desain mulai dikerjakan</h3><p>Setelah payment / DP masuk.</p></div></li>
+      <li class="step"><div class="num">7</div><div><h3>Terima preview desain</h3><p>Hanya untuk dicek, belum untuk dipakai.</p></div></li>
+      <li class="step"><div class="num">8</div><div><h3>Revisi (jika perlu)</h3><p>Gratis maksimal 2x sesuai brief awal.</p></div></li>
+      <li class="step"><div class="num">9</div><div><h3>Pelunasan</h3><p>Dilakukan setelah desain disetujui.</p></div></li>
+      <li class="step"><div class="num">10</div><div><h3>Terima hasil final</h3><p>Dikirim setelah pelunasan selesai.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="section" id="catatan">
+    <div class="notes">
+      <h2>Catatan penting</h2>
+      <p class="sub">Baca ketentuan ini sebelum order agar proses berjalan lancar.</p>
+      <ul>
+        <li>No cancel setelah desain mulai dikerjakan.</li>
+        <li>Slow respon lebih dari 1x24 jam bisa membuat pengerjaan tertunda.</li>
+        <li>Revisi tambahan atau ganti konsep dikenakan biaya tambahan.</li>
+        <li>Payment lewat deadline tanpa konfirmasi, order batal otomatis.</li>
+        <li>Dilarang memakai preview sebelum payment selesai.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="kontak" style="padding-bottom:72px">
+    <div class="section-head">
+      <h2>Hubungi Riiy Design</h2>
+      <p>Sampaikan jenis desain yang kamu butuhkan lewat salah satu kontak ini.</p>
+    </div>
+    <div class="contacts">
+
+      <!-- ISI NOMOR TELEPON DI SINI:
+           1) Ganti +62XXXXXXXXXX di bagian "tel:" dengan nomor kamu (tanpa spasi, contoh tel:+6281234567890)
+           2) Ganti tulisan [NOMOR TELEPON] dengan nomor yang mau ditampilkan -->
+      <a class="contact" href="tel:+62XXXXXXXXXX">
+        <span class="label">Telepon</span>
+        <span class="value">[NOMOR TELEPON]</span>
+      </a>
+
+      <a class="contact" href="https://www.instagram.com/riiydesign_" target="_blank" rel="noopener">
+        <span class="label">Instagram</span>
+        <span class="value">@riiydesign_</span>
+      </a>
+
+      <a class="contact" href="https://www.tiktok.com/@riiydesign_" target="_blank" rel="noopener">
+        <span class="label">TikTok</span>
+        <span class="value">@riiydesign_</span>
+      </a>
+
+    </div>
+  </section>
+</div>
+
+<footer>Terima kasih telah menggunakan jasa Riiy Design.</footer>
+
+</body>
+</html>
